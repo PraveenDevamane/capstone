@@ -1,0 +1,312 @@
+[
+  {
+    "time": "09:02",
+    "customer": "Anjali",
+    "message": "Hi Meera, 1 kg chocolate truffle for tomorrow evening, pickup. Thanks!",
+    "event_type": "new_order",
+    "items": [
+      {
+        "name": "chocolate truffle cake",
+        "quantity": "1",
+        "unit": "kg",
+        "cake_type": "chocolate truffle",
+        "eggless": false
+      }
+    ],
+    "quantity": "1",
+    "cake_type": "chocolate truffle",
+    "eggless": false,
+    "date": "tomorrow",
+    "mode": "pickup",
+    "address": null,
+    "amount_paid": 0
+  },
+  {
+    "time": "09:15",
+    "customer": "Rohit",
+    "message": "need half kg red velvet eggless + 6 cupcakes, deliver to HSR on fri",
+    "event_type": "new_order",
+    "items": [
+      {
+        "name": "red velvet cake",
+        "quantity": "0.5",
+        "unit": "kg",
+        "cake_type": "red velvet",
+        "eggless": true
+      },
+      {
+        "name": "cupcakes",
+        "quantity": 6,
+        "unit": "each",
+        "cake_type": null,
+        "eggless": false
+      }
+    ],
+    "quantity": null,
+    "cake_type": "red velvet",
+    "eggless": true,
+    "date": "fri",
+    "mode": "delivery",
+    "address": "HSR",
+    "amount_paid": 0
+  },
+  {
+    "time": "09:40",
+    "customer": "Farhan",
+    "message": "Same as last time pls",
+    "event_type": "unclear",
+    "items": [],
+    "quantity": null,
+    "cake_type": null,
+    "eggless": false,
+    "date": null,
+    "mode": null,
+    "address": null,
+    "amount_paid": 0
+  },
+  {
+    "time": "10:05",
+    "customer": "Kavya",
+    "message": "2 kg choco truffle for my son's bday tmrw, delivery to Jayanagar 4th block. also 12 brownies",
+    "event_type": "new_order",
+    "items": [
+      {
+        "name": "chocolate truffle cake",
+        "quantity": "2",
+        "unit": "kg",
+        "cake_type": "chocolate truffle",
+        "eggless": false
+      },
+      {
+        "name": "brownies",
+        "quantity": 12,
+        "unit": "each",
+        "cake_type": null,
+        "eggless": false
+      }
+    ],
+    "quantity": null,
+    "cake_type": "chocolate truffle",
+    "eggless": false,
+    "date": "tomorrow",
+    "mode": "delivery",
+    "address": "Jayanagar 4th block",
+    "amount_paid": 0
+  },
+  {
+    "time": "10:30",
+    "customer": "Sneha",
+    "message": "Do you do gluten free?",
+    "event_type": "question",
+    "items": [],
+    "quantity": null,
+    "cake_type": null,
+    "eggless": false,
+    "date": null,
+    "mode": null,
+    "address": null,
+    "amount_paid": 0
+  },
+  {
+    "time": "11:10",
+    "customer": "Rohit",
+    "message": "sorry make the cupcakes 12 not 6",
+    "event_type": "amendment",
+    "items": [
+      {
+        "name": "cupcakes",
+        "quantity": 12,
+        "unit": "each",
+        "cake_type": null,
+        "eggless": false
+      }
+    ],
+    "quantity": 12,
+    "cake_type": null,
+    "eggless": false,
+    "date": null,
+    "mode": null,
+    "address": null,
+    "amount_paid": 0
+  },
+  {
+    "time": "11:45",
+    "customer": "Imran",
+    "message": "one and a half kg red velvet, tomorrow, pickup",
+    "event_type": "new_order",
+    "items": [
+      {
+        "name": "red velvet cake",
+        "quantity": "1.5",
+        "unit": "kg",
+        "cake_type": "red velvet",
+        "eggless": false
+      }
+    ],
+    "quantity": "1.5",
+    "cake_type": "red velvet",
+    "eggless": false,
+    "date": "tomorrow",
+    "mode": "pickup",
+    "address": null,
+    "amount_paid": 0
+  },
+  {
+    "time": "15:00",
+    "customer": "Divya",
+    "message": "3 cookie jars and 10 cupcakes. Deliver Sat to Koramangala",
+    "event_type": "new_order",
+    "items": [
+      {
+        "name": "cookie jars",
+        "quantity": 3,
+        "unit": "each",
+        "cake_type": null,
+        "eggless": false
+      },
+      {
+        "name": "cupcakes",
+        "quantity": 10,
+        "unit": "each",
+        "cake_type": null,
+        "eggless": false
+      }
+    ],
+    "quantity": null,
+    "cake_type": null,
+    "eggless": false,
+    "date": "sat",
+    "mode": "delivery",
+    "address": "Koramangala",
+    "amount_paid": 0
+  },
+  {
+    "time": "13:05",
+    "customer": "Anjali",
+    "message": "Meera cancel my order please, plans changed",
+    "event_type": "cancellation",
+    "items": [],
+    "quantity": null,
+    "cake_type": null,
+    "eggless": false,
+    "date": null,
+    "mode": null,
+    "address": null,
+    "amount_paid": 0
+  },
+  {
+    "time": "14:30",
+    "customer": "Kiran",
+    "message": "1 kg chocolate cake today 7pm deliver possible?",
+    "event_type": "new_order",
+    "items": [
+      {
+        "name": "chocolate cake",
+        "quantity": "1",
+        "unit": "kg",
+        "cake_type": "chocolate",
+        "eggless": false
+      }
+    ],
+    "quantity": "1",
+    "cake_type": "chocolate",
+    "eggless": false,
+    "date": "today",
+    "mode": "delivery",
+    "address": null,
+    "amount_paid": 0
+  },
+  {
+    "time": "15:00",
+    "customer": "Divya",
+    "message": "3 cookie jars and 10 cupcakes. Deliver Sat to Koramangala",
+    "event_type": "new_order",
+    "items": [
+      {
+        "name": "cookie jars",
+        "quantity": 3,
+        "unit": "each",
+        "cake_type": null,
+        "eggless": false
+      },
+      {
+        "name": "cupcakes",
+        "quantity": 10,
+        "unit": "each",
+        "cake_type": null,
+        "eggless": false
+      }
+    ],
+    "quantity": null,
+    "cake_type": null,
+    "eggless": false,
+    "date": "sat",
+    "mode": "delivery",
+    "address": "Koramangala",
+    "amount_paid": 0
+  },
+  {
+    "time": "16:10",
+    "customer": "Kavya",
+    "message": "Paid 1000 advance on GPay",
+    "event_type": "payment",
+    "items": [],
+    "quantity": null,
+    "cake_type": null,
+    "eggless": false,
+    "date": null,
+    "mode": null,
+    "address": null,
+    "amount_paid": 1000
+  },
+  {
+    "time": "17:00",
+    "customer": "Imran",
+    "message": "Can you make it 2 kg instead?",
+    "event_type": "question",
+    "items": [],
+    "quantity": null,
+    "cake_type": null,
+    "eggless": false,
+    "date": null,
+    "mode": null,
+    "address": null,
+    "amount_paid": 0
+  },
+  {
+    "time": "17:20",
+    "customer": "Neha",
+    "message": "1 kg choco truffle tomorrow pls, delivery JP Nagar",
+    "event_type": "new_order",
+    "items": [
+      {
+        "name": "chocolate truffle cake",
+        "quantity": "1",
+        "unit": "kg",
+        "cake_type": "chocolate truffle",
+        "eggless": false
+      }
+    ],
+    "quantity": "1",
+    "cake_type": "chocolate truffle",
+    "eggless": false,
+    "date": "tomorrow",
+    "mode": "delivery",
+    "address": null,
+    "amount_paid": 0
+  },
+  {
+    "time": "17:45",
+    "customer": "Rohit",
+    "message": "Paid full amount",
+    "event_type": "unclear",
+    "items": [],
+    "quantity": null,
+    "cake_type": null,
+    "eggless": false,
+    "date": null,
+    "mode": null,
+    "address": null,
+    "amount_paid": 0
+  }
+]
